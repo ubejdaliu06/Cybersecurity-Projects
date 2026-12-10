@@ -11,7 +11,7 @@ int main(int argc, char* argv[]) {
                                          po::value<std::string>()->default_value("1-1024"),
                                          "set a port range from 1 to n")(
         "threads,t", po::value<int>()->default_value(100), "max concurrent threads")(
-        "expiry_time,e", po::value<uint8_t>()->default_value(2)->value_name("sec"),
+        "expiry_time,e", po::value<unsigned int>()->default_value(5)->value_name("sec"),
         "timeout in seconds")("verbose,v", "verbose output");
 
     po::variables_map vm;
@@ -34,10 +34,14 @@ int main(int argc, char* argv[]) {
     std::string ip = vm["dname"].as<std::string>();
     std::string port = vm["ports"].as<std::string>();
     int threads = vm["threads"].as<int>();
-    uint8_t expiry_time = vm["expiry_time"].as<uint8_t>();
+    const auto expiry_time = vm["expiry_time"].as<unsigned int>();
+    if (expiry_time == 0 || expiry_time > 255) {
+        std::cerr << "Timeout must be between 1 and 255 seconds.\n";
+        return 1;
+    }
 
     PortScanner scanner;
-    scanner.set_options(ip, port, threads, expiry_time);
+    scanner.set_options(ip, port, threads, static_cast<uint8_t>(expiry_time));
     scanner.start();
     scanner.run();
 

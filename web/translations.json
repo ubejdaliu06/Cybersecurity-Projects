@@ -1,0 +1,278 @@
+{
+  "Hash Identifier": {
+    "description": "Identifiko llojin e hash-it nga prefiksi, gjatësia dhe karakteret.",
+    "topics": "Familjet MD5, SHA, bcrypt dhe Argon2 • Formati PHC • Përputhja e modeleve • Funksionet pa efekte anësore"
+  },
+  "HTTP Headers Scanner": {
+    "description": "Kontrollo header-at HTTP për masa sigurie që mungojnë ose janë të dobëta.",
+    "topics": "Bazat e HTTP • CSP, HSTS dhe X-Frame-Options • Kërkesat me httpx • Vlerësimi i sigurisë"
+  },
+  "Password Manager": {
+    "description": "Ruaj fjalëkalime në një kasafortë lokale të enkriptuar me fjalëkalim kryesor.",
+    "topics": "Derivimi i çelësave me Argon2id • Enkriptimi AES-GCM • Ruajtja e sigurt në disk • Fjalëkalimi kryesor"
+  },
+  "Simple Port Scanner": {
+    "description": "Skaner asinkron i portave TCP, ndërtuar në C++ nga @deniskhud.",
+    "topics": "Programimi me socket TCP • Hyrje/dalje asinkrone • Identifikimi i shërbimeve"
+  },
+  "Keylogger": {
+    "description": "Regjistro ngjarjet e tastierës bashkë me kohën kur ndodhin.",
+    "topics": "Trajtimi i ngjarjeve • Leximi dhe shkrimi i skedarëve • Përdorimi etik"
+  },
+  "Caesar Cipher": {
+    "description": "Enkripto dhe dekripto tekst me shifrën e Cezarit nga terminali.",
+    "topics": "Kriptografia klasike • Provat me të gjitha kombinimet • Ndërtimi i mjeteve CLI"
+  },
+  "DNS Lookup CLI Tool": {
+    "description": "Kërko rekorde DNS dhe të dhëna WHOIS nga terminali.",
+    "topics": "Protokollet DNS • Kërkesat WHOIS • Kërkimi i kundërt DNS"
+  },
+  "Simple Vulnerability Scanner": {
+    "description": "Krahaso softuerin me databazat CVE për dobësi të njohura.",
+    "topics": "Databazat CVE • Skanimi i varësive • Vlerësimi i dobësive"
+  },
+  "Network Traffic Analyzer": {
+    "description": "Kap dhe analizo paketat e trafikut të rrjetit.",
+    "topics": "Kapja e paketave • Analiza e protokolleve • Paraqitja e trafikut"
+  },
+  "Hash Cracker": {
+    "description": "Provo rikuperimin e fjalëkalimeve nga hash-et me fjalorë dhe kombinime.",
+    "topics": "Algoritmet hash • Sulmet me fjalor • Siguria e fjalëkalimeve"
+  },
+  "Steganography Multi-Tool": {
+    "description": "Fshih të dhëna brenda imazheve, audios, kodeve QR, PDF-ve dhe tekstit.",
+    "topics": "Steganografia në formate të ndryshme • Enkriptimi AEAD • Unicode pa gjerësi • Audio LSB • Kodet QR dhe Reed-Solomon"
+  },
+  "Deserialization Gadget Lab": {
+    "description": "Analizo Marshal dhe YAML të pabesueshëm pa aktivizuar objektet, pastaj provo dobësitë.",
+    "topics": "Zinxhirët gadget • Formati binar Marshal • Kontrolli i ekzekutimit • Bllokimi me TracePoint • CVE-2026-41316"
+  },
+  "Canary Token Generator": {
+    "description": "Krijo honeytoken në serverin tënd që dërgojnë alarm kur hapen.",
+    "topics": "Mbrojtja me karrema • Honeytoken • Protokolli MySQL • Ndryshimi i PDF/DOCX • Alarmet me webhook dhe Telegram"
+  },
+  "Phishing Domain Generator & Quishing Scanner": {
+    "description": "Gjenero variante mashtruese domenesh dhe zbulo phishing në kode QR.",
+    "topics": "Karakteret që duken njësoj • Gabimet e qëllimshme në domene • Analiza QR • Informacioni për domenet"
+  },
+  "SSH Brute Force Detector": {
+    "description": "Monitoro dhe blloko përpjekjet masive për hyrje në SSH.",
+    "topics": "Analiza e regjistrave • Zbulimi i sulmeve • Automatizimi i firewall-it"
+  },
+  "Simple C2 Beacon": {
+    "description": "Studio një agjent dhe server komandimi e kontrolli në laborator.",
+    "topics": "Arkitektura C2 • MITRE ATT&CK • Protokolli WebSocket • Kodimi XOR"
+  },
+  "Base64 Encoder/Decoder": {
+    "description": "Kodo dhe dekodo të dhëna në disa formate.",
+    "topics": "Kodimi Base64 dhe Base32 • Kodimi i URL-ve • Zbulimi automatik i formatit"
+  },
+  "Linux CIS Hardening Auditor": {
+    "description": "Kontrollo nëse konfigurimi Linux përputhet me standardet CIS.",
+    "topics": "Standardet CIS • Forcimi i sistemit • Vlerësimi i përputhshmërisë • Skriptet shell"
+  },
+  "Systemd Persistence Scanner": {
+    "description": "Gjej mekanizma që ruajnë qasjen në Linux pas rinisjes.",
+    "topics": "Teknikat e qëndrueshmërisë • Brendësia e systemd • Analiza cron • Kërkimi i kërcënimeve"
+  },
+  "Linux eBPF Security Tracer": {
+    "description": "Gjurmo thirrjet e sistemit në kohë reale me eBPF.",
+    "topics": "Programet eBPF • Gjurmimi i thirrjeve të sistemit • BCC • Monitorimi i sigurisë"
+  },
+  "Trojan Application Builder": {
+    "description": "Demonstrim mësimor i ciklit të një programi trojan.",
+    "topics": "Struktura e trojanëve • Nxjerrja e të dhënave • Enkriptimi i skedarëve • Cikli i sulmit"
+  },
+  "DNS Sinkhole": {
+    "description": "Blloko domene keqdashëse përmes DNS, ngjashëm me Pi-hole.",
+    "topics": "Protokolli DNS • Listat e bllokimit • Regjistrimi i kërkesave • Mbrojtja e rrjetit"
+  },
+  "Firewall Rule Engine": {
+    "description": "Lexo dhe valido rregullat e iptables dhe nftables.",
+    "topics": "Funksionimi i firewall-it • Analiza e rregullave • iptables dhe nftables • Gjuha V"
+  },
+  "LLM Prompt Injection Firewall": {
+    "description": "Izolo tekstin e pabesueshëm, autorizo thirrjet e mjeteve dhe kontrollo daljen për sekrete.",
+    "topics": "Kufizimi sipas origjinës • Gjurmimi i të dhënave të pabesueshme • Etiketat Unicode • Kontrolli i varianteve të kodimit • OWASP LLM01:2025"
+  },
+  "Security News Scraper": {
+    "description": "Mblidh lajme për sigurinë kibernetike nga burime të ndryshme.",
+    "topics": "Nxjerrja e të dhënave nga uebi • Analiza CVE • Ruajtja në databazë"
+  },
+  "Payload Obfuscation Engine": {
+    "description": "Studio fshehjen e payload-eve me disa shtresa transformimi.",
+    "topics": "Teknikat e fshehjes • Polimorfizmi • Shmangia e antivirusit • Zbulimi me nënshkrime"
+  },
+  "SIEM Dashboard": {
+    "description": "Mblidh regjistrat dhe lidh ngjarjet e sigurisë në një panel.",
+    "topics": "Konceptet SIEM • Lidhja e ngjarjeve • Zhvillimi frontend dhe backend"
+  },
+  "Token Abuse Playground": {
+    "description": "Laborator me mbi 15 dobësi token-ësh për t'i provuar dhe rregulluar.",
+    "topics": "Dobësitë JWT • Sulmet OAuth • Siguria e sesioneve • Analiza forenzike e token-ëve"
+  },
+  "Supply Chain Attack Simulator": {
+    "description": "Simulo ngatërrimin e varësive përmes një pakete të rreme PyPI.",
+    "topics": "Sulmet në zinxhirin e furnizimit • Ngatërrimi i varësive • Siguria e paketave • Funksionimi i PyPI"
+  },
+  "DDoS Mitigation Tool": {
+    "description": "Zbulo rritje të papritura të trafikut të rrjetit.",
+    "topics": "Zbulimi DDoS • Kufizimi i kërkesave • Zbulimi i anomalive"
+  },
+  "Secrets Scanner": {
+    "description": "Kontrollo kodin dhe historinë Git për sekrete të ekspozuara.",
+    "topics": "Zbulimi i sekreteve • Entropia Shannon • k-anonimiteti HIBP • Raportet SARIF"
+  },
+  "API Security Scanner": {
+    "description": "Skaner dobësish API për përdorim në organizata.",
+    "topics": "OWASP API Top 10 • Fuzzing me mësim makinerik • Testimi GraphQL dhe SOAP"
+  },
+  "Wireless Deauth Detector": {
+    "description": "Monitoro sulmet që shkëpusin pajisjet nga Wi-Fi.",
+    "topics": "Siguria pa tela • Kapja e paketave • Zbulimi i sulmeve"
+  },
+  "Credential Enumeration": {
+    "description": "Studio mbledhjen e kredencialeve pas komprometimit në laborator.",
+    "topics": "Nxjerrja e kredencialeve • Forenzika e shfletuesit • Mjetet red team • Gjuha Nim"
+  },
+  "Binary Analysis Tool": {
+    "description": "Çmonto dhe analizo skedarë të ekzekutueshëm.",
+    "topics": "Analiza binare • Nxjerrja e vargjeve të tekstit • Zbulimi i programeve keqdashëse"
+  },
+  "Chaos Engineering Security Tool": {
+    "description": "Simulo dështime sigurie dhe mat reagimin e kontrolleve mbrojtëse.",
+    "topics": "Eksperimentet me dështime sigurie • Autentikimi • TLS dhe DNS • Rikuperimi"
+  },
+  "Credential Rotation Enforcer": {
+    "description": "Ndiq dhe zbato politikat e ndërrimit të kredencialeve.",
+    "topics": "Higjiena e kredencialeve • Ndërrimi i sekreteve • Panelet e përputhshmërisë • Integrimi API"
+  },
+  "Race Condition Exploiter": {
+    "description": "Laborator sulmi dhe mbrojtjeje ndaj kushteve të garës TOCTOU.",
+    "topics": "Sulmet TOCTOU • Shpenzimi i dyfishtë • Shfrytëzimi paralel • Paraqitja e kushteve të garës"
+  },
+  "JA3/JA4 TLS Fingerprinting Tool": {
+    "description": "Identifiko klientët TLS nga gjurma e negocimit të lidhjes.",
+    "topics": "Analiza e negocimit TLS • Hash-et JA3 dhe JA4 • Zbulimi i bot-ëve • Identifikimi C2"
+  },
+  "Mobile App Security Analyzer": {
+    "description": "Dekompilo dhe analizo sigurinë e aplikacioneve mobile.",
+    "topics": "Analiza APK dhe IPA • Inxhinieria e kundërt • OWASP Mobile"
+  },
+  "DLP Scanner": {
+    "description": "Zbulo rrezikun e rrjedhjes së të dhënave në skedarë, databaza dhe trafik.",
+    "topics": "Zbulimi i të dhënave personale • GDPR dhe HIPAA • Përputhja e modeleve • Klasifikimi i të dhënave"
+  },
+  "Lua/Nginx Edge Backend": {
+    "description": "Ndërto një backend të plotë CRUD me Lua brenda Nginx.",
+    "topics": "Përpunimi në skaj të rrjetit • OpenResty • Skriptet Lua • WAF • JWT në skaj"
+  },
+  "Privesc Playground": {
+    "description": "Laborator me mbi 20 mënyra për të provuar ngritjen e privilegjeve.",
+    "topics": "Shfrytëzimi SUID • Keqpërdorimi sudo • Rrëmbimi cron • GTFOBins • Keqpërdorimi i capabilities"
+  },
+  "SBOM Generator & Vulnerability Matcher": {
+    "description": "Gjenero inventarin e komponentëve të softuerit dhe krahasoji me CVE.",
+    "topics": "Formatet SPDX dhe CycloneDX • Analiza e varësive • Databazat CVE • Përputhshmëria EO 14028"
+  },
+  "Subdomain Takeover Scanner": {
+    "description": "Zbulo rekorde DNS që tregojnë te burime të liruara.",
+    "topics": "Enumerimi DNS • Analiza CNAME • Marrja e burimeve cloud • Programet bug bounty"
+  },
+  "GraphQL Security Tester": {
+    "description": "Automatizo testimin e dobësive GraphQL.",
+    "topics": "Sulmet me introspection • DoS përmes thellësisë së kërkesës • Anashkalimi i autorizimit • Keqpërdorimi i kërkesave në grup"
+  },
+  "Docker Security Audit": {
+    "description": "Kontrollo sigurinë Docker sipas standardit CIS Docker Benchmark.",
+    "topics": "Standardet CIS • Siguria e kontejnerëve • Raportet në disa formate"
+  },
+  "API Rate Limiter": {
+    "description": "Shtresë ndërmjetëse për kufizimin e shpërndarë të kërkesave API.",
+    "topics": "Algoritmi token bucket • Sistemet e shpërndara • Ruajtja me Redis"
+  },
+  "Encrypted Chat Application": {
+    "description": "Komuniko në kohë reale me enkriptim nga skaji në skaj.",
+    "topics": "Signal Protocol • Double Ratchet • WebAuthn • WebSocket"
+  },
+  "Exploit Development Framework": {
+    "description": "Kornizë modulare për zhvillimin e shfrytëzimeve në laborator.",
+    "topics": "Zhvillimi i shfrytëzimeve • Gjenerimi i payload-eve • Arkitektura me shtojca"
+  },
+  "AI Threat Detection": {
+    "description": "Zbulo kërcënime në Nginx me mësim makinerik.",
+    "topics": "Kombinimi i modeleve AE, RF dhe IF • Ekzekutimi ONNX • Zbulimi në kohë reale"
+  },
+  "Zingela Stateless Scanner": {
+    "description": "Skaner masiv TCP/UDP pa gjendje, projektuar për shpejtësinë e linjës.",
+    "topics": "Skanimi SYN pa gjendje • Cookie SipHash • Permutimi me grupe ciklike • AF_PACKET dhe AF_XDP"
+  },
+  "Bug Bounty Platform": {
+    "description": "Platformë e plotë për raportimin dhe trajtimin e dobësive.",
+    "topics": "Zhvillimi frontend dhe backend • Vlerësimi CVSS • Automatizimi i proceseve"
+  },
+  "Cloud Security Compliance Dashboard": {
+    "description": "Ndiq përputhshmërinë CIS, SOC2 dhe HIPAA në disa platforma cloud.",
+    "topics": "Standardet CIS • Përputhshmëria SOC2 dhe HIPAA • Balancimi i kostos dhe sigurisë • Zbulimi i ndryshimeve të konfigurimit"
+  },
+  "Malware Analysis Platform": {
+    "description": "Analizo automatikisht programe keqdashëse në mjedis të izoluar.",
+    "topics": "Analiza e programeve keqdashëse • Izolimi sandbox • Rregullat YARA • Nxjerrja e treguesve IOC"
+  },
+  "Quantum Resistant Encryption": {
+    "description": "Eksploro kriptografinë rezistente ndaj kompjuterëve kuantikë.",
+    "topics": "Algoritmet postkuantike • Enkriptimi hibrid • Kyber dhe Dilithium"
+  },
+  "Zero Day Vulnerability Scanner": {
+    "description": "Zbulo dobësi me fuzzing të udhëhequr nga mbulimi i kodit.",
+    "topics": "Gjenerimi i mjedisit të testimit • Ndërtimi me ASAN • Fushatat AFL++ • Heqja e dublikatave sipas stack hash • Verifikimi me Magma • Paketat e raportimit"
+  },
+  "Distributed Password Cracker": {
+    "description": "Provo rikuperimin e fjalëkalimeve me përpunim të shpërndarë dhe GPU.",
+    "topics": "Sistemet e shpërndara • Përpunimi me GPU • Provat kundër hash-eve"
+  },
+  "Kernel Rootkit Detection": {
+    "description": "Zbulo rootkit në nivelin e kernel-it.",
+    "topics": "Funksionimi i kernel-it • Forenzika e memories • Zbulimi i rootkit-eve"
+  },
+  "Blockchain Smart Contract Auditor": {
+    "description": "Analizo kontrata inteligjente Solidity për dobësi sigurie.",
+    "topics": "Kontratat inteligjente • Analiza statike • Siguria Solidity"
+  },
+  "Adversarial ML Attacker": {
+    "description": "Gjenero shembuj kundërshtarë për të testuar modelet e mësimit makinerik.",
+    "topics": "Sulmet ndaj modeleve ML • FGSM dhe DeepFool • Qëndrueshmëria e modeleve"
+  },
+  "Reverse-Engineering": {
+    "description": "Platformë mësimore për inxhinierinë e kundërt.",
+    "topics": ""
+  },
+  "Hardware Security Module Emulator": {
+    "description": "Emulo një modul HSM në softuer që kompilohet si bibliotekë PKCS#11 .so.",
+    "topics": "PKCS#11 dhe Cryptoki C ABI • Verifikimi kundrejt header-ave OASIS • AES-GCM dhe CBC • RSA, ECDSA dhe ECDH • Argon2id dhe ruajtja e enkriptuar • pkcs11-tool"
+  },
+  "Network Covert Channel": {
+    "description": "Studio teknikat e nxjerrjes së të dhënave përmes kanaleve të fshehta.",
+    "topics": "Kanalet e fshehta • Nxjerrja e të dhënave • Steganografia"
+  },
+  "Automated Penetration Testing": {
+    "description": "Automatizo procesin e testimit të depërtimit.",
+    "topics": "Automatizimi i pentest-it • Nga zbulimi te shfrytëzimi • Gjenerimi i raporteve"
+  },
+  "Haskell Reverse Proxy": {
+    "description": "Ndërto një reverse proxy funksional me shtresa sigurie në Haskell.",
+    "topics": "Programimi funksional • Projektimi i reverse proxy • Shtresat e sigurisë • Haskell"
+  },
+  "\"Monitor the Situation\" Dashboard": {
+    "description": "Ndiq gjendjen e kërcënimeve kibernetike në kohë reale.",
+    "topics": "Burimet e inteligjencës së kërcënimeve • Ritmi EPSS, KEV dhe CVE • Rrëmbimet BGP • Shpërndarja me WebSocket • Pamja SOC me glob 3D"
+  },
+  "Honeypot Network": {
+    "description": "Vendos dhe analizo një rrjet honeypot me disa shërbime.",
+    "topics": "Vendosja e honeypot-eve • Analiza e sjelljes së sulmuesit • Nxjerrja e treguesve IOC • Lidhja me MITRE"
+  },
+  "Supply Chain Security Analyzer": {
+    "description": "Analizo dobësitë e varësive të softuerit.",
+    "topics": "Siguria e zinxhirit të furnizimit • Analiza e varësive • Paketat keqdashëse"
+  }
+}

@@ -19,3 +19,13 @@ __pycache__/
 .mypy_cache/
 .pytest_cache/
 .ruff_cache/
+
+# Local builds and private runtime files
+*.exe
+*.pyc
+*.log
+.env.*
+!.env.example
+data/
+test-results/
+backups/

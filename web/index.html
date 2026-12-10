@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Laboratori yt lokal i sigurisë kibernetike. Projekte, udhëzime dhe praktikë TCP në një vend.">
+  <meta name="theme-color" content="#101311">
+  <title>Cyber Lab · Projekte të sigurisë</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Kalo te përmbajtja</a>
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 7-7M12 3v2M3 12h2M12 19v2M19 12h2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Zm0 0v15"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-git" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-4c0-1-.5-2-1-2 3-.4 6-1.5 6-6a5 5 0 0 0-1.5-3.5c.2-.8.2-2-.5-3.5-2 0-3 1-4 1.5a13 13 0 0 0-5 0C8 4 7 3 5 3c-.7 1.5-.7 2.7-.5 3.5A5 5 0 0 0 3 10c0 4.5 3 5.6 6 6-.5.5-1 1-1 2v4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 4 12 8-12 8Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+  </svg>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/?view=projects" aria-label="Cyber Lab, ballina"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M22 9H10v23h12m8-27v27h7"/></svg><span>CYBER<span class="brand-light">LAB</span><small>SIGURI / PRAKTIKË</small></span></a>
+    <div class="nav-label">WORKSPACE</div>
+    <nav aria-label="Navigimi kryesor">
+      <a class="nav-item active" href="/?view=projects" data-view="projects"><svg><use href="#i-grid"/></svg>Projektet<span id="nav-count" class="nav-number">—</span></a>
+      <a class="nav-item" href="/?view=scanner" data-view="scanner"><svg><use href="#i-radar"/></svg>Port Scanner<span class="live-dot"></span></a>
+      <a class="nav-item" href="/?view=roadmaps" data-view="roadmaps"><svg><use href="#i-route"/></svg>Rrugët e karrierës</a>
+      <a class="nav-item" href="/?view=resources" data-view="resources"><svg><use href="#i-book"/></svg>Burimet mësimore</a>
+    </nav>
+    <div class="nav-label level-label">NIVELET E TUA</div>
+    <div class="level-nav" aria-label="Filtro sipas nivelit">
+      <button data-level="foundations"><span class="level-dot foundations"></span>Bazat<span data-count="foundations">—</span></button>
+      <button data-level="beginner"><span class="level-dot beginner"></span>Fillestar<span data-count="beginner">—</span></button>
+      <button data-level="intermediate"><span class="level-dot intermediate"></span>Mesatar<span data-count="intermediate">—</span></button>
+      <button data-level="advanced"><span class="level-dot advanced"></span>Avancuar<span data-count="advanced">—</span></button>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="progress-card"><span>Hap pas hapi.</span><p>Provo. Kupto. Ndërto.</p><div class="progress-track"><span id="progress-fill"></span></div><small id="progress-copy">Progresi yt ruhet në këtë shfletues.</small></div>
+      <a class="source-link" href="https://github.com/CarterPerez-dev/Cybersecurity-Projects" target="_blank" rel="noopener noreferrer"><svg><use href="#i-git"/></svg>Projekti origjinal në GitHub</a>
+      <div class="local-label"><span class="live-dot"></span> MJEDIS LOKAL <span>v1.0</span></div>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <button class="icon-button menu-button" id="menu-button" aria-label="Hap navigimin" aria-expanded="false" aria-controls="sidebar"><svg><use href="#i-menu"/></svg></button>
+      <div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumb-current">Projektet</strong></div>
+      <div class="topbar-right"><span class="local-pill"><span class="live-dot"></span> Në kompjuterin tënd</span><span class="profile" aria-label="Profili lokal">L</span></div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div id="global-error" class="notice error" role="alert" hidden></div>
+      <section id="projects-view" class="view">
+        <div class="hero">
+          <div class="hero-copy"><div class="eyebrow"><span class="tiny-line"></span>MËSIM PËRMES PRAKTIKËS</div><h1>Nga kureshtja,<br>te <em>aftësia.</em></h1><p>Siguria kibernetike mësohet duke e provuar.<br>Gjej projektin tënd të radhës dhe fillo këtu.</p><button class="primary" id="hero-scanner"><svg><use href="#i-play"/></svg>Provo Port Scanner</button><span class="hero-note">Një lidhje TCP. Një koncept më i qartë.</span></div>
+          <div class="network-visual" aria-hidden="true"><div class="visual-label">TCP / CONNECTION MAP<span>127.0.0.1</span></div><canvas id="network-canvas"></canvas><div class="visual-footer"><span><i></i> LABORATORI YT</span><span>EXPLORE · BUILD · LEARN</span></div></div>
+        </div>
+        <div class="stats-strip"><div><strong id="stat-total">—</strong><span>projekte për t’u eksploruar</span></div><div><strong id="stat-source">—</strong><span>projekte me kod burimor</span></div><div><strong>4</strong><span>nivele, nga bazat te avancimi</span></div><div class="stat-personal"><svg><use href="#i-check"/></svg><strong id="stat-done">0</strong><span>të përfunduara nga ti</span></div></div>
+        <section class="catalog-section" aria-labelledby="catalog-title">
+          <div class="section-heading"><div><div class="eyebrow muted">BIBLIOTEKA JOTE</div><h2 id="catalog-title">Zgjidh sfidën e radhës<span>.</span></h2></div><span class="result-count" id="result-count" role="status">Po ngarkohen projektet…</span></div>
+          <div class="catalog-toolbar"><label class="search-box"><svg><use href="#i-search"/></svg><span class="sr-only">Kërko projekt ose teknologji</span><input type="search" id="project-search" placeholder="Kërko projekt, teknologji, temë…" autocomplete="off"><kbd>/</kbd></label><label class="sort-label"><span class="sr-only">Rendit projektet</span><select id="project-sort"><option value="default">Sipas nivelit</option><option value="title">Emri A–Z</option><option value="saved">Të ruajturat në fillim</option></select></label></div>
+          <div class="filter-row"><div class="filter-tabs" role="group" aria-label="Niveli i projektit"><button class="selected" data-filter="all" aria-pressed="true">Të gjitha</button><button data-filter="foundations" aria-pressed="false">Bazat</button><button data-filter="beginner" aria-pressed="false">Fillestar</button><button data-filter="intermediate" aria-pressed="false">Mesatar</button><button data-filter="advanced" aria-pressed="false">Avancuar</button></div><label class="saved-filter"><input type="checkbox" id="saved-only"><svg><use href="#i-mark"/></svg>Të ruajturat</label></div>
+          <div id="project-grid" class="project-grid" aria-busy="true"></div>
+          <div id="empty-state" class="empty-state" hidden><svg><use href="#i-search"/></svg><h3>Asnjë projekt për këtë kërkim.</h3><p>Provo një fjalë tjetër ose hiqi filtrat.</p><button class="secondary" id="reset-filters">Pastro filtrat</button></div>
+        </section>
+      </section>
+      <section id="scanner-view" class="view" hidden>
+        <div class="page-heading"><div class="eyebrow">LABORATORI / RRJETET</div><h1>Simple Port <em>Scanner.</em></h1><p>Shiko cilat porta pranojnë lidhje TCP. Provo fillimisht laboratorin në kompjuterin tënd.</p></div>
+        <div class="scanner-layout">
+          <section class="panel scan-panel" aria-labelledby="scan-title"><div class="panel-title"><svg><use href="#i-radar"/></svg><h2 id="scan-title">Skanim i ri</h2><span class="chip">TCP CONNECT</span></div><form id="scan-form"><label for="scan-target">Adresa e objektivit</label><input id="scan-target" name="target" value="127.0.0.1" required maxlength="253" spellcheck="false" autocomplete="off"><label for="scan-ports">Portat</label><input id="scan-ports" name="ports" value="22,80,443" required maxlength="1500" spellcheck="false" autocomplete="off"><p class="field-help">Një portë, listë ose interval: 80 · 22,80,443 · 8000-8010. Deri në 256 porta.</p><label for="scan-timeout">Pritja për çdo lidhje</label><select id="scan-timeout" name="timeout"><option value="0.5">0.5 sekonda</option><option value="1">1 sekondë</option><option value="2">2 sekonda</option><option value="3" selected>3 sekonda</option></select><p class="scan-note">Skano vetëm sisteme që i zotëron ose ke leje t’i testosh.</p><button class="primary scan-submit" type="submit" id="scan-submit"><svg><use href="#i-play"/></svg>Nis skanimin</button></form><div id="scan-error" class="notice error" role="alert" hidden></div></section>
+          <section class="panel lab-panel" aria-labelledby="lab-title"><div class="eyebrow">PROVOJE VETË</div><h2 id="lab-title">E njëjta portë.<br>Dy gjendje.</h2><p>Hap një dëgjues TCP lokal, skanoje, pastaj mbylle dhe skanoje përsëri. Rezultati ndryshon sepse ndryshon programi që dëgjon.</p><div class="lab-endpoint"><span id="lab-state" class="state-badge">JOAKTIV</span><code id="lab-address">127.0.0.1 : —</code></div><div class="lab-actions"><button class="secondary" id="lab-toggle">Hap portën e provës</button><button class="text-button" id="lab-use" disabled>Përdore në skanim</button></div><p id="lab-message" class="field-help" role="status">Porta zgjidhet automatikisht. Shërbimet e tua mbeten të paprekura.</p><a class="text-link" href="/?project=simple-port-scanner" id="scanner-docs">Lexo si funksionon TCP</a></section>
+        </div>
+        <section class="panel results-panel" aria-labelledby="results-title"><div class="panel-title"><h2 id="results-title">Rezultatet</h2><span id="scan-status" class="field-help" role="status">Gati për skanim</span><button class="text-button export-button" id="export-results" disabled><svg><use href="#i-download"/></svg>Eksporto JSON</button></div><div id="results-empty" class="results-empty"><svg><use href="#i-radar"/></svg><h3>Çdo lidhje tregon diçka.</h3><p>Nis një skanim ose hap portën e provës.</p></div><div id="results-content" hidden><div class="scan-summary" id="scan-summary"></div><div class="table-scroll"><table><thead><tr><th scope="col">Porta / TCP</th><th scope="col">Gjendja</th><th scope="col">Shërbimi i zakonshëm</th><th scope="col">Koha</th></tr></thead><tbody id="scan-rows"></tbody></table></div><p class="field-help result-explanation">Emri i shërbimit bazohet te numri i portës; nuk identifikon programin që po punon.</p></div></section>
+        <div class="state-explanations"><div><span class="state-badge open">OPEN</span><p>Një program e pranoi lidhjen TCP.</p></div><div><span class="state-badge closed">CLOSED</span><p>Objektivi e refuzoi lidhjen.</p></div><div><span class="state-badge filtered">FILTERED</span><p>Afati mbaroi pa përgjigje; shkaku mund të jetë filtër ose rrjet i paarritshëm.</p></div><div><span class="state-badge error-state">ERROR</span><p>Lidhja dështoi nga një gabim rrjeti; nuk provon që porta është e mbyllur.</p></div></div>
+      </section>
+      <section id="reading-view" class="view" hidden><div class="page-heading"><div class="eyebrow" id="reading-eyebrow">MËSIMI VAZHDON</div><h1 id="reading-title">Burimet mësimore</h1><p id="reading-description">Materialet e projektit origjinal, në një hapësirë për lexim.</p></div><div class="panel document standalone-document" id="reading-content"></div></section>
+      <footer class="page-footer"><span>Ndërto aftësi. Kupto sistemet.</span><span>Materialet: CarterPerez-dev & kontribuesit · AGPL-3.0</span></footer>
+    </main>
+  </div>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow">HAPËSIRA E PROJEKTIT</span><button class="icon-button" id="close-dialog" aria-label="Mbyll projektin"><svg><use href="#i-close"/></svg></button></div><div class="dialog-heading"><span id="dialog-level" class="level-badge"></span><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-actions"><button class="secondary" id="complete-project"><svg><use href="#i-check"/></svg><span>Shëno si të përfunduar</span></button><a class="text-link" id="dialog-github" target="_blank" rel="noopener noreferrer">Kodi / udhëzimi në GitHub</a><button class="primary" id="dialog-scanner" hidden>Hap laboratorin TCP</button></div></div><div class="dialog-body"><nav id="module-nav" class="module-nav" aria-label="Kapitujt e projektit"></nav><article id="project-document" class="document" aria-live="polite"></article></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

@@ -1,9 +1,9 @@
-# ©AngelaMos | 2026
+# Â©AngelaMos | 2026
 # vite.dockerfile
 
 FROM node:25-alpine AS build
 
-RUN corepack enable && corepack prepare pnpm@10.29.1 --activate
+RUN npm install --global pnpm@10.29.1
 
 WORKDIR /app
 
